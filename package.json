@@ -1,0 +1,30 @@
+{
+  "name": "madhav3137",
+  "version": "1.0.0",
+  "description": "Animated square-grid GitHub profile README cards for Madhav3137",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/render.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Madhav3137/Madhav3137.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Madhav3137/Madhav3137/issues"
+  },
+  "homepage": "https://github.com/Madhav3137/Madhav3137#readme",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

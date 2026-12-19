@@ -1,0 +1,143 @@
+{
+  "username": "Madhav3137",
+  "name": "MADHAV",
+  "role": "Computer Science Engineering Student | Full Stack Developer | AI/ML & Cybersecurity Enthusiast who builds intelligent systems and cinematic web experiences.",
+  "location": "Rajpura, Punjab, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "x": 0.03,
+    "y": 0.088,
+    "size": 0.454
+  },
+  "about": [
+    {
+      "message": "Building an AI-powered Insider Threat Detection System with real-time anomaly detection, intelligent incident investigation and cybersecurity analytics.",
+      "date": "Present"
+    },
+    {
+      "message": "Learning advanced AI/ML, cybersecurity, system design, data structures and algorithms.",
+      "date": "2026"
+    },
+    {
+      "message": "Shipped projects involving full-stack student management, ESP32-based IoT automation and interactive developer experiences.",
+      "date": "2025"
+    },
+    {
+      "message": "Started my Computer Science Engineering journey in 2024 at Chitkara University.",
+      "date": "2024"
+    }
+  ],
+  "education": {
+    "degree": "BE Computer Science Engineering",
+    "institution": "Chitkara University, Rajpura, Punjab",
+    "period": "2024–2028",
+    "cgpa": "9.67"
+  },
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Scikit-learn", "icon": "scikitlearn" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "AI Insider Threat Detection",
+      "repo": "insider-threat-detection",
+      "url": "https://github.com/Madhav3137/insider-threat-detection",
+      "description": "AI-powered cybersecurity platform detecting abnormal user behaviour using Isolation Forest, real-time WebSockets and AI-assisted investigations.",
+      "language": "Python",
+      "tags": ["AI/ML", "Cybersecurity", "FastAPI"]
+    },
+    {
+      "name": "Personal Portfolio",
+      "repo": "portfolio",
+      "url": "https://github.com/Madhav3137/portfolio",
+      "description": "Interactive developer portfolio combining creative visual storytelling, animations, dark/light themes and modern frontend experiences.",
+      "language": "JavaScript",
+      "tags": ["React", "Creative Coding", "UI/UX"]
+    },
+    {
+      "name": "FitMatch",
+      "repo": "fit-match",
+      "url": "https://github.com/Madhav3137/fit-match",
+      "description": "Fashion-tech size recommendation platform that matches users' body measurements with retailer sizing charts to recommend the best clothing size, explain fit, show confidence and suggest alternatives.",
+      "language": "TypeScript",
+      "tags": ["Fashion Tech", "Size Recommendation", "E-commerce"]
+    },
+    {
+      "name": "DefenSys",
+      "repo": "defensys",
+      "url": "",
+      "description": "AI-powered security auditing platform featuring SSH security checks, file permission analysis, SUID/SGID detection, network and firewall auditing, and Gemini AI-powered security analysis.",
+      "language": "Python",
+      "tags": ["Cybersecurity", "Security Auditing", "Generative AI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@madhav._.kansal",
+      "url": "https://www.instagram.com/madhav._.kansal/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Madhav3137",
+      "url": "https://github.com/Madhav3137",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/madhavkansal",
+      "url": "https://www.linkedin.com/in/madhavkansal/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "madhavkansal75@gmail.com",
+      "url": "mailto:madhavkansal75@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "accent": "red",
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F6E9E4", "#F4D1CB", "#EEADA6", "#E67972", "#DF4644", "#B81217", "#6E090D"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#261011", "#4A0E12", "#751218", "#A8161C", "#DC2A2F", "#F4686B", "#FFD0CC"]
+    },
+    "languageColors": {
+      "Python": "#E1141A",
+      "JavaScript": "#F08A80",
+      "TypeScript": "#9A0B10",
+      "Java": "#C43C39",
+      "C++": "#7A1F24",
+      "HTML": "#FF5A5E",
+      "CSS": "#B8474B",
+      "Other": "#7A5E5A"
+    }
+  }
+}

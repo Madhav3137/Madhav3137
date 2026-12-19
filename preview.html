@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madhav3137 — GitHub Profile README Preview</title>
+  <style>
+    :root {
+      --page-bg: #f6f8fa;
+      --gh-bg: #ffffff;
+      --gh-border: #d0d7de;
+      --gh-text: #1f2328;
+      --gh-muted: #656d76;
+    }
+    body.dark {
+      --page-bg: #010409;
+      --gh-bg: #0d1117;
+      --gh-border: #30363d;
+      --gh-text: #e6edf3;
+      --gh-muted: #848d97;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--page-bg);
+      color: var(--gh-text);
+    }
+    .toolbar {
+      max-width: 960px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .toolbar h1 {
+      font-size: 16px;
+      margin: 0;
+      font-weight: 600;
+    }
+    .toolbar .sub {
+      color: var(--gh-muted);
+      font-size: 13px;
+      margin-left: 8px;
+      font-weight: 400;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--gh-border);
+      background: var(--gh-bg);
+      color: var(--gh-text);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    button.active {
+      border-color: #E1141A;
+      color: #E1141A;
+    }
+    .readme-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+    .readme-wrap.split {
+      max-width: 1860px;
+      grid-template-columns: repeat(auto-fit, minmax(840px, 1fr));
+    }
+    .gh-box {
+      border: 1px solid var(--gh-border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .gh-box.light { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+    .gh-box.dark { background: #0d1117; color: #e6edf3; border-color: #30363d; }
+    .gh-header {
+      padding: 10px 16px;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      border-bottom: 1px solid currentColor;
+      border-color: inherit;
+      display: flex;
+      justify-content: space-between;
+      opacity: 0.85;
+    }
+    .gh-body {
+      padding: 24px 32px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .gh-body p {
+      margin: 0 0 12px;
+      text-align: center;
+      line-height: 0;
+    }
+    .gh-body p:last-child { margin-bottom: 0; }
+    .gh-body img {
+      display: inline-block;
+      vertical-align: top;
+      border: 0;
+      height: auto;
+    }
+    .gh-body a {
+      text-decoration: none;
+    }
+    .pair {
+      display: flex;
+      justify-content: space-between;
+      gap: 1.5%;
+      margin-bottom: 12px;
+    }
+    .pair > a, .pair > img {
+      width: 49.2%;
+      display: block;
+    }
+    .pair > a > img {
+      width: 100%;
+    }
+    .links-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 2%;
+      margin-bottom: 12px;
+    }
+    .links-row > a {
+      width: 23.5%;
+      display: block;
+    }
+    .links-row > a > img {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <h1>Madhav3137/README.md <span class="sub">GitHub width (~896px inner)</span></h1>
+    </div>
+    <div class="controls">
+      <button id="btn-both" class="active" onclick="setMode('both')">Side by Side</button>
+      <button id="btn-light" onclick="setMode('light')">Light</button>
+      <button id="btn-dark" onclick="setMode('dark')">Dark</button>
+    </div>
+  </div>
+  <main id="root" class="readme-wrap split"></main>
+  <script>
+    function renderPane(mode) {
+      const s = (name) => `profile/cards/${name}-${mode}.svg`;
+      return `
+        <section class="gh-box ${mode}">
+          <div class="gh-header">
+            <span>Madhav3137 / README.md</span>
+            <span>${mode.toUpperCase()} MODE</span>
+          </div>
+          <div class="gh-body">
+            <p><img alt="MADHAV header" src="${s('header')}" width="100%"></p>
+            <p><img alt="About git log" src="${s('about')}" width="100%"></p>
+            <p><img alt="Tech stack" src="${s('stack')}" width="100%"></p>
+            <div class="pair">
+              <img alt="GitHub stats" src="${s('stats')}">
+              <img alt="Top languages" src="${s('languages')}">
+            </div>
+            <p><img alt="Contributions and streak" src="${s('streak')}" width="100%"></p>
+            <p><img alt="Projects heading" src="${s('projects-heading')}" width="100%"></p>
+            <div class="pair">
+              <a href="https://github.com/Madhav3137/insider-threat-detection" target="_blank" rel="noreferrer"><img alt="AI Insider Threat Detection" src="${s('project-insider-threat-detection')}"></a>
+              <a href="https://github.com/Madhav3137/portfolio" target="_blank" rel="noreferrer"><img alt="Personal Portfolio" src="${s('project-portfolio')}"></a>
+            </div>
+            <div class="pair">
+              <a href="https://github.com/Madhav3137/fit-match" target="_blank" rel="noreferrer"><img alt="FitMatch" src="${s('project-fit-match')}"></a>
+              <img alt="DefenSys" src="${s('project-defensys')}">
+            </div>
+            <div class="links-row">
+              <a href="https://www.instagram.com/madhav._.kansal/" target="_blank" rel="noreferrer"><img alt="Instagram" src="${s('link-instagram')}"></a>
+              <a href="https://github.com/Madhav3137" target="_blank" rel="noreferrer"><img alt="GitHub" src="${s('link-github')}"></a>
+              <a href="https://www.linkedin.com/in/madhavkansal/" target="_blank" rel="noreferrer"><img alt="LinkedIn" src="${s('link-linkedin')}"></a>
+              <a href="mailto:madhavkansal75@gmail.com"><img alt="Email" src="${s('link-email')}"></a>
+            </div>
+            <p><img alt="Footer git push origin main" src="${s('footer')}" width="100%"></p>
+          </div>
+        </section>
+      `;
+    }
+
+    function setMode(mode) {
+      const root = document.getElementById('root');
+      document.querySelectorAll('.controls button').forEach((b) => b.classList.remove('active'));
+      document.getElementById('btn-' + mode).classList.add('active');
+      document.body.classList.toggle('dark', mode === 'dark');
+      if (mode === 'both') {
+        root.className = 'readme-wrap split';
+        root.innerHTML = renderPane('light') + renderPane('dark');
+      } else {
+        root.className = 'readme-wrap';
+        root.innerHTML = renderPane(mode);
+      }
+    }
+    setMode('both');
+  </script>
+</body>
+</html>
